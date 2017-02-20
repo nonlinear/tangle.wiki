@@ -1,0 +1,1 @@
+discuss group functionality here. the goal is for `.title-active` to travel thru `.title-group` objects. discuss.
