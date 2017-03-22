@@ -1,2 +1,2 @@
 - [toolbox.nyc/tangle](http://toolbox.nyc/tangle)
-- questions? [talk to us.](mailto:info@nicholasfrota.com?subject=Toolbox Tangle)
+- questions?  email us at info@nicholasfrota.com or [twitter](http://twitter.com/nonlinear)
