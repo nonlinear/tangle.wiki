@@ -9,4 +9,4 @@ Add complex functions writing only CSS and HTML:
 
 Need different functions on the same page? you can have different names, like `.modal-*` for a modal function, `.sidebar-*` for a sidebar, etc. They're all self contained.
 
-__Discuss:__ when removing `.title-active` from object, add a `.title-out` silent class for mere half second, then take it off too. This way it's easy to add out transitions, too.
+__Discuss:__ when removing `.title-active` from object, add a `.title-out` silent class for mere half second, then take it off too. This way it's easy to add out animations, too.
